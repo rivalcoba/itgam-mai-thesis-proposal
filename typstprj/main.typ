@@ -15,7 +15,8 @@
 #include "sections/00-indice.typ"
 #pagebreak()
 // Contenido académico.
-#include "sections/01-resumen.typ"
+#include "sections/01-a-resumen.typ"
+#include "sections/01-b-abstract.typ"
 #include "sections/02-planteamiento.typ"
 #include "sections/03-objetivos.typ"
 #include "sections/04-estado-arte.typ"
