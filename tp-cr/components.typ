@@ -1,4 +1,4 @@
-#import "styles.typ": burgundy, line-gray, muted, navy, paper-gray
+#import "../tp-cr/styles.typ": burgundy, line-gray, muted, navy, paper-gray
 
 #let tracking-label(body) = text(
   size: 10pt,
