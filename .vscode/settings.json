@@ -1,5 +1,5 @@
 {
     "tinymist.fontPaths": [
-        "${workspaceFolder}/typstprj/fonts"
+        "${workspaceFolder}/tp-dc/fonts"
     ]
 }
