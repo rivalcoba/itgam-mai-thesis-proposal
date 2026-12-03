@@ -1,5 +1,5 @@
-#import "../tp-cr/styles.typ": gold, navy
-#import "../tp-cr/components.typ": info-card
+#import "styles.typ": gold, navy
+#import "components.typ": info-card
 
 #let cover(data) = page(
   paper: "a4",
